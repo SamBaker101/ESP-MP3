@@ -1,2 +1,4 @@
 # ESP-MP3
-A minimal mp3 player using an ESP32
+
+## Background
+I am attempting to make a minimal MP3 using an ESP32
